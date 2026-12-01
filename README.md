@@ -1,2 +1,2 @@
-# computational_material
-the scripts for computational materials
+# Calculation Kit 
+the scripts for the VASP Flow for Electrocatalysis and Machine Learning Interatomic Potential
